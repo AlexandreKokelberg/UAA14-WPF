@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\UAA14 WPF\\UAA14-WPF\\Intro_WPF_Alexandre_Kokelberg_4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3BC6E8A-4A03-439E-8873-0CE4569E1AC0}|Intro_WPF_Alexandre_Kokelberg_4.csproj|h:\\uaa14 wpf\\uaa14-wpf\\intro_wpf_alexandre_kokelberg_4\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F3BC6E8A-4A03-439E-8873-0CE4569E1AC0}|Intro_WPF_Alexandre_Kokelberg_4.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3BC6E8A-4A03-439E-8873-0CE4569E1AC0}|Intro_WPF_Alexandre_Kokelberg_4.csproj|h:\\uaa14 wpf\\uaa14-wpf\\intro_wpf_alexandre_kokelberg_4\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3BC6E8A-4A03-439E-8873-0CE4569E1AC0}|Intro_WPF_Alexandre_Kokelberg_4.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "H:\\UAA14 WPF\\UAA14-WPF\\Intro_WPF_Alexandre_Kokelberg_4\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "H:\\UAA14 WPF\\UAA14-WPF\\Intro_WPF_Alexandre_Kokelberg_4\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-17T07:56:07.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "H:\\UAA14 WPF\\UAA14-WPF\\Intro_WPF_Alexandre_Kokelberg_4\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "H:\\UAA14 WPF\\UAA14-WPF\\Intro_WPF_Alexandre_Kokelberg_4\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T07:56:04.796Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

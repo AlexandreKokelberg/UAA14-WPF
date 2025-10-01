@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Alexandre_Kokelberg_Calculatrice_WPF/1.0.0": {
+        "runtime": {
+          "Alexandre_Kokelberg_Calculatrice_WPF.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Alexandre_Kokelberg_Calculatrice_WPF/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

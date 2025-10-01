@@ -1,0 +1,38 @@
+﻿<Window x:Class="WPF_Alexandre_Kokelberg_Agencements.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPF_Alexandre_Kokelberg_Agencements"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*"/>
+            <ColumnDefinition Width="1*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="1*"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+        <StackPanel>
+            <Button Content="button 1" Height="100"/>
+            <Button Content="button 2" Height="100"/>
+        </StackPanel>
+        <DockPanel Grid.Column="1">
+            <Button Height="40" DockPanel.Dock="Top" Content="Top"/>
+            <Button Height="40" DockPanel.Dock="Bottom" Content="Bottom"/>
+            <Button DockPanel.Dock="Left" Content="Left"/>
+            <Button DockPanel.Dock="Right" Content="Right"/>
+            <Button Content="Direction"/>
+        </DockPanel>
+        <WrapPanel Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Button Content="Button 1"/>
+            <Button Content="Button 1"/>
+            <Button Content="Button 1"/>
+            <Button Content="Button 1"/>
+            <Button Content="Button 1"/>
+            <Button Content="Button 1"/>
+        </WrapPanel>
+    </Grid>
+</Window>

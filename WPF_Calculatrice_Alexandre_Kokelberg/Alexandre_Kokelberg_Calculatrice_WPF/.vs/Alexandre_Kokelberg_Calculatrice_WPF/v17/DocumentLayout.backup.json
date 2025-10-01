@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\UAA14 WPF\\UAA14-WPF\\WPF_Calculatrice_Alexandre_Kokelberg\\Alexandre_Kokelberg_Calculatrice_WPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C2150E-7641-4030-BB69-D82FD4D4527A}|Alexandre_Kokelberg_Calculatrice_WPF.csproj|h:\\uaa14 wpf\\uaa14-wpf\\wpf_calculatrice_alexandre_kokelberg\\alexandre_kokelberg_calculatrice_wpf\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A5C2150E-7641-4030-BB69-D82FD4D4527A}|Alexandre_Kokelberg_Calculatrice_WPF.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C2150E-7641-4030-BB69-D82FD4D4527A}|Alexandre_Kokelberg_Calculatrice_WPF.csproj|h:\\uaa14 wpf\\uaa14-wpf\\wpf_calculatrice_alexandre_kokelberg\\alexandre_kokelberg_calculatrice_wpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5C2150E-7641-4030-BB69-D82FD4D4527A}|Alexandre_Kokelberg_Calculatrice_WPF.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5C2150E-7641-4030-BB69-D82FD4D4527A}|Alexandre_Kokelberg_Calculatrice_WPF.csproj|h:\\uaa14 wpf\\uaa14-wpf\\wpf_calculatrice_alexandre_kokelberg\\alexandre_kokelberg_calculatrice_wpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{A5C2150E-7641-4030-BB69-D82FD4D4527A}|Alexandre_Kokelberg_Calculatrice_WPF.csproj|solutionrelative:app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "H:\\UAA14 WPF\\UAA14-WPF\\WPF_Calculatrice_Alexandre_Kokelberg\\Alexandre_Kokelberg_Calculatrice_WPF\\App.xaml",
+              "RelativeDocumentMoniker": "App.xaml",
+              "ToolTip": "H:\\UAA14 WPF\\UAA14-WPF\\WPF_Calculatrice_Alexandre_Kokelberg\\Alexandre_Kokelberg_Calculatrice_WPF\\App.xaml",
+              "RelativeToolTip": "App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-01T06:54:08.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "H:\\UAA14 WPF\\UAA14-WPF\\WPF_Calculatrice_Alexandre_Kokelberg\\Alexandre_Kokelberg_Calculatrice_WPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "H:\\UAA14 WPF\\UAA14-WPF\\WPF_Calculatrice_Alexandre_Kokelberg\\Alexandre_Kokelberg_Calculatrice_WPF\\MainWindow.xaml*",
+              "RelativeToolTip": "MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-01T06:42:29.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "H:\\UAA14 WPF\\UAA14-WPF\\WPF_Calculatrice_Alexandre_Kokelberg\\Alexandre_Kokelberg_Calculatrice_WPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "H:\\UAA14 WPF\\UAA14-WPF\\WPF_Calculatrice_Alexandre_Kokelberg\\Alexandre_Kokelberg_Calculatrice_WPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T06:42:24.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
